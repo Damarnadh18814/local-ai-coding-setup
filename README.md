@@ -7,7 +7,7 @@
 Got banned from Claude Code? Anthropic? This script sets you up with local alternatives in minutes:
 
 - **Ollama** — Local LLM runtime (no cloud, no ban risk)
-- **OpenCode** — Open-source Claude Code alternative
+- **OpenAI Codex CLI** — Official Claude Code alternative from OpenAI
 - **codereview-ollama** — Your existing CLI for code review
 
 ## Quick Install
@@ -29,8 +29,9 @@ chmod +x setup.sh
 
 1. Detects your OS (macOS/Linux)
 2. Installs Ollama (if not present)
-3. Installs OpenCode CLI
-4. Creates helpful shortcuts
+3. Pulls qwen2.5-coder model (recommended)
+4. Installs OpenAI Codex CLI
+5. Shows quick start commands
 
 ## Manual Setup (If You Prefer)
 
@@ -39,10 +40,11 @@ chmod +x setup.sh
 curl -fsSL https://ollama.ai/install.sh | sh
 ollama pull qwen2.5-coder
 
-# Install OpenCode
-brew install opencodeai/tap/opencode  # macOS
+# Install OpenAI Codex CLI
+curl -sL https://github.com/openai/codex-cli/releases/latest/download/codex-cli-darwin -o /usr/local/bin/codex  # macOS
 # or
-curl -sL https://github.com/opencodeai/opencode/releases/latest/download/opencode_linux_amd64 -o /usr/local/bin/opencode
+curl -sL https://github.com/openai/codex-cli/releases/latest/download/codex-cli-linux -o /usr/local/bin/codex  # linux
+chmod +x /usr/local/bin/codex
 
 # Code review with your existing CLI
 npx codereview-ollama src/index.js
