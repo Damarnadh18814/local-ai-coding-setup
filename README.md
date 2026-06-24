@@ -67,10 +67,9 @@ npx codereview-ollama src/index.js
 
 ## Monetization
 
-**Free**: Base setup script  
-**Pro** ($9): Premium scripts + custom prompts + video tutorial
-
-Support this project → [GitHub Sponsors](https://github.com/sponsors/Damarnadh18814)
+**Free**: Full functionality  
+**Support**: [Ko-fi](https://ko-fi.com/sairamgubbala) — instant tips appreciated
+**GitHub Sponsors**: https://github.com/sponsors/Damarnadh18814 (recurring)
 
 ## License
 
